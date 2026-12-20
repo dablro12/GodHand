@@ -1,7 +1,9 @@
 # Training and cross-validation
 
 Scripts for the five-split experiments in the paper. The video-level splits of the
-20 training videos are in [`folds.json`](folds.json).
+20 training videos are in [`folds.json`](folds.json). Parts of the original pipeline were
+not retained (see Notes), so these scripts are a partial re-implementation and results
+may differ from the paper.
 
 ## Data preparation
 
@@ -53,5 +55,7 @@ Data paths and work directories are overridden on the command line by the run sc
 
 - The original label converter was not retained; `prepare_coco.py` re-implements it from the
   rule described in the paper.
-- The glove classifier (YOLO11s-cls) was trained with Ultralytics on hand crops
-  (5 epochs, batch 256, image size 224); its training script was not retained.
+- The glove classifier (YOLO11s-cls) was trained with Ultralytics (5 epochs, batch 256,
+  image size 224, from the checkpoint arguments); its training script was not retained.
+- The SSD-Det settings differed between splits; `configs/` holds the Split 1 configuration only.
+- No MOTA/MOTP evaluation script is included.

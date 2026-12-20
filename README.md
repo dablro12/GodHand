@@ -39,7 +39,7 @@ resources/godhand/
 
 ## Model weights
 
-Weights are not stored in this repository. Place them in
+Trained weights have not been released yet. Once available, place them in
 `model/a_tarball_subdirectory/`, which is mounted at `/opt/ml/model/` at runtime:
 
 | File | Model |
