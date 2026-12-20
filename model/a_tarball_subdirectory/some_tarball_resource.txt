@@ -1,0 +1,8 @@
+# a_tarball_subdirectory/some_tarball_resource.txt 내부
+Model Tree 
+
+a_tarball_subdirectory
+└── ssddet.pth
+└── yolov13l_model.pt
+└── yolov11s_glove_color_cls.pt
+└── yolov11s_glove_color_cls.pt

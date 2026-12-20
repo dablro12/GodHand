@@ -1,0 +1,6 @@
+-e /opt/app/resources/godhand/yolov13
+huggingface-hub==0.34.4
+numpy==1.26.4
+lap>=0.5.12
+opencv-python
+pathlib

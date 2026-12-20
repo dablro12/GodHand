@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+
+# weights, archives, media
+*.pt
+*.pth
+*.onnx
+*.whl
+*.tar.gz
+*.zip
+*.mp4
+*.avi
+
+# runtime data and environments
+/test/
+/test_long/
+/test_original/
+/resources/settings/
+**/output/
