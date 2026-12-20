@@ -29,6 +29,7 @@ inference.py                     # end-to-end inference (challenge submission)
 Dockerfile, requirements.txt     # container definition
 do_build.sh, do_save.sh, ...     # build / test / export scripts
 model/                           # tracker config; weights go here (see below)
+training/                        # five-split training, validation and Box Trimmer
 resources/godhand/
   glove_classifer/               # glove classifier inference
   ssddet/                        # SSD-Det detector and ByteTrack tracking script
@@ -59,6 +60,12 @@ named `godhand_miniconda_settings`.
 ./do_test_run.sh   # run on test/input, write to test/output
 ./do_save.sh       # export the image for Grand Challenge
 ```
+
+## Training
+
+See [`training/README.md`](training/README.md) for the five-split experiments:
+YOLOv13-L training, validation and BoT-SORT tracking, SSD-Det and Co-DETR with and
+without the Box Trimmer, and the video-level splits used in the paper.
 
 ## Data
 
